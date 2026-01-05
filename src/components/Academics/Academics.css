@@ -1,0 +1,22 @@
+
+.academicsh1{
+    height: 500px;
+    width: 100%;
+  flex: 1;
+     background-image: url(/src/assets/student2.jpg); 
+    
+     background-size: cover; 
+     display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+   
+}
+.academicsh1 h1{
+
+  font-size: 100px;
+  color: white;
+}
+.footer1{
+    margin-top: 0px;
+}
